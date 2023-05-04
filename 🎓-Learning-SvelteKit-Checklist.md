@@ -1,4 +1,4 @@
-## 🎓 Svelte checklist
+## Checklist
 
 Learn Svelte here: https://learn.svelte.dev/tutorial
 
