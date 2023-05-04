@@ -56,3 +56,7 @@ Learn Svelte here: https://learn.svelte.dev/tutorial
 - Advanced loading
 - Environment variables
 - ✅ Conclusion
+
+## TLDR
+
+Easy to learn but some concepts might me difficult to understand.
